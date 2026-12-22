@@ -179,7 +179,7 @@ You can adapt this repository to:
 | **Consulting Project** | Build OpenShift UPI automation for a client’s Dev/Test/Prod setup with compliance deliverables. |
 | **Corporate DevOps Practice** | Demonstrate readiness for NERC CIP or FISMA audits. |
 | **Training Program** | Use this repo as a lab for DevOps students or interns to learn regulated infrastructure automation. |
-| **Personal Portfolio** | Showcase real-world enterprise automation capabilities for interviews or proposals. |
+| **Personal Portfolio** | Showcase real-world enterprise automation capabilities. |
 
 ---
 
